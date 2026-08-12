@@ -1,5 +1,10 @@
 My name is Cezary. I'm an experienced full-stack Ruby on Rails developer at [Visuality](https://visuality.pl), a Ruby on Rails software house from Warsaw, Poland. I specialize in Rails and DevOps, with a growing focus on AI/LLM integrations in web applications. Before software I designed power distribution grids and ran IT infrastructure.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visuality-grid-dark.svg">
+  <img alt="Visuality - a year of the team's commits" src="visuality-grid-light.svg">
+</picture>
+
 ## What I work on
 
 [#what-i-work-on](#what-i-work-on)
@@ -59,4 +64,5 @@ Ruby · Rails · JavaScript · Turbo / Stimulus · Next.js · React · PostgreSQ
 - Visuality org: [@visualitypl](https://github.com/visualitypl)
 - LinkedIn: [in/cezary-kłos-software](https://www.linkedin.com/in/cezary-k%C5%82os-software/)
 - Twitter / X: [cezaryklos](https://twitter.com/cezaryklos)
-- Email: cezary.klos@gmail.com
+- Email: <cezary.klos@gmail.com>
+
